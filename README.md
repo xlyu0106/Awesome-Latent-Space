@@ -24,7 +24,13 @@ This repository manually collects works in **latent space**, which will be conti
 
 **[2025/11/30]** We release the initial version!
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YU-deep/Awesome-Latent-Space&type=Date)](https://star-history.com/#YU-deep/Awesome-Latent-Space&Date)
+<a href="https://www.star-history.com/?repos=xlyu0106%2FAwesome-Latent-Space&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xlyu0106/Awesome-Latent-Space&type=date&theme=dark&legend=top-left&sealed_token=1XVZ_a105xhDqx4ycs_dvxDR9Z03xNo2RCPMFrt41F8KUckDkKB9JjyB7H1HRUzWS-lVD8aoOypaFGK59PoHrhFN9_NXtkFKoRLclaB5IOLdsnKGEHtF6Q" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xlyu0106/Awesome-Latent-Space&type=date&legend=top-left&sealed_token=1XVZ_a105xhDqx4ycs_dvxDR9Z03xNo2RCPMFrt41F8KUckDkKB9JjyB7H1HRUzWS-lVD8aoOypaFGK59PoHrhFN9_NXtkFKoRLclaB5IOLdsnKGEHtF6Q" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=xlyu0106/Awesome-Latent-Space&type=date&legend=top-left&sealed_token=1XVZ_a105xhDqx4ycs_dvxDR9Z03xNo2RCPMFrt41F8KUckDkKB9JjyB7H1HRUzWS-lVD8aoOypaFGK59PoHrhFN9_NXtkFKoRLclaB5IOLdsnKGEHtF6Q" />
+ </picture>
+</a>
 
 ## 🌟 Overview
 - [📖 News](#-news)
